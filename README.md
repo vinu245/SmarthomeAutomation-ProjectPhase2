@@ -1,153 +1,152 @@
 # SmarthomeAutomation-ProjectPhase2
 # Advanced Smart Home Automation System (Python + Flask)
 
-A secure and intelligent Smart Home Automation System built using Python, integrating Face Recognition with Access History, Voice Control, Gas Leakage Safety, and Web/Mobile Access.
+PROJECT OVERVIEW
 
-Designed for academic projects, IoT learning, and real-world smart home simulation.
+This project is a Python-based Smart Home Automation System that provides secure and intelligent control of home appliances.
+The system integrates face recognition with access history, voice control, gas leakage detection with automatic shutdown, and remote access using a web or mobile interface.
 
-🚀 Key Features
+The project is designed for academic use, IoT learning, and real-world smart home simulation.
 
-🔐 Face Lock System
+KEY FEATURES
+
+Face Lock Security System
 
 Face detection using OpenCV
 
-Logs authorized and unauthorized access
+Door unlock based on face detection
 
-📜 Face Access History
+Face Access History
 
-Timestamped logs stored in CSV
+Stores authorized and unauthorized face access
 
-🎙 Voice-Controlled Automation
+Records date and time in a CSV file
 
-Control lights and fan using voice commands
+Voice-Controlled Automation
 
-🌐 Web & Mobile Access
+Control appliances using voice commands
 
-Flask-based responsive web interface
+Web and Mobile Access
 
-🚨 Gas Leakage Detection
+Control devices using a Flask web application
 
-Automatic power shutdown for safety
+Accessible from mobile browser
 
-💡 Appliance Control
+Gas Leakage Detection and Safety
 
-3 Lights
+Simulated gas sensor monitoring
 
-1 Fan
+Automatically turns OFF all devices during leakage
 
-🧠 System Architecture
+Appliance Control
+
+Three Lights
+
+One Fan
+
+SYSTEM ARCHITECTURE
+
 User (Voice / Web / Mobile)
-        ↓
-     Flask Server
-        ↓
- Smart Device Controller
-        ↓
- ----------------------------------
- | Lights | Fan | Face Lock | Gas |
- ----------------------------------
+↓
+Flask Web Server
+↓
+Smart Device Controller
+↓
+Lights | Fan | Face Lock | Gas Sensor
 
-🛠 Tech Stack
-Technology	Usage
-Python	Core logic
-Flask	Web & mobile interface
-OpenCV	Face detection
-SpeechRecognition	Voice input
-Pyttsx3	Voice feedback
-HTML/CSS	Frontend UI
-CSV	Face access history
-📁 Project Structure
-smart_home/
+TECHNOLOGIES USED
+
+Python – Core programming language
+Flask – Web and mobile interface
+OpenCV – Face detection
+SpeechRecognition – Voice input
+PyTTSX3 – Voice feedback
+HTML and CSS – User interface
+CSV File – Face access history storage
+
+PROJECT STRUCTURE
+
+smart_home
 │
 ├── app.py
 ├── requirements.txt
 ├── face_history.csv
-├── README.md
-└── templates/
-    └── index.html
+├── README.txt
+└── templates
+└── index.html
 
-⚙️ Installation
-1️⃣ Clone Repository
+INSTALLATION AND SETUP
+
+Step 1: Clone or download the project
 git clone https://github.com/your-username/smart-home-automation.git
+
+Step 2: Navigate to the project folder
 cd smart-home-automation
 
-2️⃣ Install Dependencies
+Step 3: Install required libraries
 pip install -r requirements.txt
 
-
-⚠️ Windows users (PyAudio fix):
-
+If PyAudio installation fails on Windows:
 pip install pipwin
 pipwin install pyaudio
 
-3️⃣ Run the Application
+RUNNING THE APPLICATION
+
 python app.py
 
-
-Open in browser:
-
+Open the following URL in a browser:
 http://127.0.0.1:5000
 
+The application can also be accessed on a mobile device connected to the same network.
 
-📱 Works on mobile when connected to the same network.
+VOICE COMMANDS
 
-🎤 Voice Commands
-Command	Action
-"Light one on"	Turn ON Light 1
-"Light one off"	Turn OFF Light 1
-"Fan on"	Turn ON Fan
-"Fan off"	Turn OFF Fan
-🔐 Face History Logging
+Light one on – Turns ON light 1
+Light one off – Turns OFF light 1
+Fan on – Turns ON fan
+Fan off – Turns OFF fan
 
-Stored in face_history.csv
+FACE ACCESS HISTORY
 
-Records:
-
+Face access history is stored in the file face_history.csv.
+Each entry contains:
 Date
-
 Time
+Access status (Authorized or Unauthorized)
 
-Access Type
+GAS SAFETY AUTOMATION
 
-🚨 Gas Safety Automation
+The gas sensor is simulated in software.
+When gas level exceeds the safety limit:
 
-Simulated gas sensor monitoring
+All lights and fan are turned OFF automatically
 
-Automatically:
+Voice alert is triggered
 
-Turns OFF all appliances
-
-Issues voice alert
-
-🎓 Academic Use Cases
+ACADEMIC USE CASES
 
 Mini Project
-
 Final Year Project
-
-Python Lab
-
+Python Programming Lab
 IoT Demonstration
+Smart Systems Learning
 
-Smart Systems Research
+FUTURE ENHANCEMENTS
 
-🔮 Future Enhancements
+Integration with Raspberry Pi or Arduino
+Use of real gas sensor (MQ-2)
+Database storage using MySQL or Firebase
+Android or Flutter mobile application
+Cloud-based monitoring and alerts
 
-Raspberry Pi / Arduino integration
+VIVA ONE-LINE DESCRIPTION
 
-Real gas sensors (MQ-2)
+This project implements a smart home automation system using Python that integrates face recognition with access history, voice control, gas safety automation, and web-based remote access.
 
-Database (MySQL / Firebase)
-
-Android / Flutter app
-
-Cloud monitoring
-
-🧾 Viva Description (One-Line)
-
-A Python-based smart home automation system integrating face recognition with access history, voice control, gas safety automation, and web-based remote access.
-
-👩‍💻 Author
+DEVELOPED BY
 
 Vinutha
-Information Science & Engineering
-Python | IoT | Smart Automation
+Information Science and Engineering
+Python and IoT Enthusiast
+
+
