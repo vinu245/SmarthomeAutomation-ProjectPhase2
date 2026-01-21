@@ -143,7 +143,8 @@ This project implements a smart home automation system using Python that integra
 
 ## DEVELOPED BY
 
-Vinutha
+Vinutha S
+
 Information Science and Engineering
 Python and IoT Enthusiast
 
